@@ -6,6 +6,12 @@ A beginner-friendly portfolio project: a LangGraph agent discovers tools exposed
 
 `User -> Streamlit/CLI -> LangGraph agent -> MCP client -> MCP server -> SQLite/Python tools`
 
+## Application output
+
+The Streamlit interface uses the MCP tools to answer questions about the sample employee database:
+
+![Streamlit agent output](assets/streamlit-agent-output.png)
+
 ## Requirements
 
 - Python 3.11 recommended
