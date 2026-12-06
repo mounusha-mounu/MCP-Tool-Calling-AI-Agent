@@ -1,0 +1,9 @@
+# Python 3.11 recommended. MCP v1 is pinned because this project uses FastMCP's v1 API.
+mcp[cli]>=1.26,<2
+langchain>=1.0,<2
+langgraph>=1.0,<2
+langchain-mcp-adapters>=0.1,<1
+langchain-groq>=1.0,<2
+groq>=0.13
+python-dotenv>=1.0
+streamlit>=1.40
